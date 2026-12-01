@@ -1,6 +1,6 @@
-# Cadence website
+# Studymoon website
 
-Single-page site for **Cadence**, an AI study planner built by Keyu Guo.
+Single-page site for **Studymoon**, an AI study planner built by Keyu Guo.
 
 - `index.html` — the whole site (embedded CSS and JS)
 - `privacy.html` — privacy policy (link this URL in the app stores)
